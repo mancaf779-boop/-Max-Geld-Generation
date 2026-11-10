@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Maxforge Lab">
+  <defs>
+    <linearGradient id="mfBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#173254"/>
+      <stop offset="1" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="mfAmber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7c948"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="120" height="120" rx="26" fill="url(#mfBg)"/>
+  <!-- spark -->
+  <path d="M92 22 L95.5 31 L105 34.5 L95.5 38 L92 47 L88.5 38 L79 34.5 L88.5 31 Z" fill="#f7c948"/>
+  <!-- anvil -->
+  <path d="M26 54
+           L74 49
+           Q86 48 98 57
+           Q88 62 76 62
+           L64 62
+           L63 70
+           L72 70
+           L79 90
+           L33 90
+           L40 70
+           L49 70
+           L48 61
+           L30 63
+           Q22 60 26 54 Z"
+        fill="url(#mfAmber)" stroke="#c97e08" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

@@ -1,11 +1,11 @@
 {
-  "name": "superpowers-dev",
+  "name": "maxforge-lab",
   "interface": {
-    "displayName": "Superpowers Dev"
+    "displayName": "Maxforge Lab"
   },
   "plugins": [
     {
-      "name": "superpowers",
+      "name": "maxforge-lab",
       "source": {
         "source": "url",
         "url": "./"

@@ -1,5 +1,5 @@
 /**
- * Tests for the visual companion's Superpowers/Prime Radiant branding.
+ * Tests for the visual companion's Maxforge Lab/Prime Radiant branding.
  */
 
 const { spawn } = require('child_process');
@@ -81,7 +81,7 @@ function createPackagedServerFixture(version) {
   fs.mkdirSync(path.join(root, '.codex-plugin'), { recursive: true });
   fs.writeFileSync(
     path.join(root, '.codex-plugin/plugin.json'),
-    JSON.stringify({ name: 'superpowers', version }, null, 2)
+    JSON.stringify({ name: 'maxforge-lab', version }, null, 2)
   );
   return {
     root,
@@ -121,15 +121,15 @@ async function test(name, fn) {
 
 function assertBrandedWithLogo(html, version = PACKAGE_VERSION) {
   assert(
-    html.includes(`Superpowers v${version}`),
+    html.includes(`Maxforge Lab v${version}`),
     'branding text should include dynamic package version'
   );
   assert(
-    !html.includes(`Superpowers v${version} by`),
+    !html.includes(`Maxforge Lab v${version} by`),
     'branding text should not include "by" when the logo is visible'
   );
   assert(
-    /<img class="brand-logo"[^>]*>\s*<span class="brand-copy">Superpowers v/.test(html),
+    /<img class="brand-logo"[^>]*>\s*<span class="brand-copy">Maxforge Lab v/.test(html),
     'visible logo should appear before the Superpowers version text'
   );
   assert(
@@ -156,7 +156,7 @@ function assertBrandedWithLogo(html, version = PACKAGE_VERSION) {
 
 function assertBrandedFallbackText(html, version = PACKAGE_VERSION) {
   assert(
-    html.includes(`Prime Radiant Superpowers v${version}`),
+    html.includes(`Prime Radiant Maxforge Lab v${version}`),
     'disabled telemetry should keep plain text Prime Radiant/Superpowers branding'
   );
 }
@@ -283,17 +283,17 @@ async function main() {
         const html = await fetchHtml(port);
         assertBrandedWithLogo(html, packagedVersion);
         assertTelemetryImage(html, packagedVersion);
-        assert(!html.includes('Superpowers vunknown'), 'packaged plugin should not fall back to unknown version');
+        assert(!html.includes('Maxforge Lab vunknown'), 'packaged plugin should not fall back to unknown version');
       });
     } finally {
       cleanup(fixture.root);
     }
   });
 
-  await test('SUPERPOWERS_DISABLE_TELEMETRY=true omits remote image but keeps local branding', async () => {
+  await test('MAXFORGE_LAB_DISABLE_TELEMETRY=true omits remote image but keeps local branding', async () => {
     const port = 3453;
     const dir = '/tmp/brainstorm-branding-disabled';
-    await withServer({ port, dir, env: { SUPERPOWERS_DISABLE_TELEMETRY: 'true' } }, async () => {
+    await withServer({ port, dir, env: { MAXFORGE_LAB_DISABLE_TELEMETRY: 'true' } }, async () => {
       writeFragment(dir);
       await sleep(300);
       const html = await fetchHtml(port);
@@ -302,10 +302,10 @@ async function main() {
     });
   });
 
-  await test('SUPERPOWERS_DISABLE_TELEMETRY=yes also omits the remote image on the waiting screen', async () => {
+  await test('MAXFORGE_LAB_DISABLE_TELEMETRY=yes also omits the remote image on the waiting screen', async () => {
     const port = 3454;
     const dir = '/tmp/brainstorm-branding-disabled-waiting';
-    await withServer({ port, dir, env: { SUPERPOWERS_DISABLE_TELEMETRY: 'yes' } }, async () => {
+    await withServer({ port, dir, env: { MAXFORGE_LAB_DISABLE_TELEMETRY: 'yes' } }, async () => {
       const html = await fetchHtml(port);
       assertBrandedFallbackText(html);
       assert(!html.includes(ASSET_URL), 'disabled telemetry should omit the remote image');

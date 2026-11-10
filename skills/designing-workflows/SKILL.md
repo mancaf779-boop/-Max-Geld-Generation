@@ -1,6 +1,6 @@
 ---
 name: designing-workflows
-description: Use when turning a goal or a pile of findings into an ordered, step-by-step workflow or plan that someone (human or agent) can execute without further questions - "make a plan", "lay out the steps", "design the workflow/pipeline/process", "how do we get from here to done". For code implementation plans specifically, prefer superpowers:writing-plans
+description: Use when turning a goal or a pile of findings into an ordered, step-by-step workflow or plan that someone (human or agent) can execute without further questions - "make a plan", "lay out the steps", "design the workflow/pipeline/process", "how do we get from here to done". For code implementation plans specifically, prefer maxforge-lab:writing-plans
 ---
 
 # Designing Workflows
@@ -13,7 +13,7 @@ A workflow is only useful if each step is unambiguous, ordered by real dependenc
 
 **Announce at start:** "I'm using the designing-workflows skill to lay this out."
 
-**Relationship to writing-plans:** For a code implementation plan (TDD tasks, files, tests), use superpowers:writing-plans instead. Use *this* skill for higher-level or non-code workflows: research pipelines, data processes, operational runbooks, multi-skill sequences.
+**Relationship to writing-plans:** For a code implementation plan (TDD tasks, files, tests), use maxforge-lab:writing-plans instead. Use *this* skill for higher-level or non-code workflows: research pipelines, data processes, operational runbooks, multi-skill sequences.
 
 ## The Process
 
@@ -80,6 +80,6 @@ Outcome: <done means ...> — verified by <observable check>
 ## Integration
 
 - **researching-topics** / **analyzing-data** — supply the findings a good plan is built on
-- **superpowers:brainstorming** — pin down a fuzzy goal before decomposing it
-- **superpowers:writing-plans** — for code implementation plans specifically
+- **maxforge-lab:brainstorming** — pin down a fuzzy goal before decomposing it
+- **maxforge-lab:writing-plans** — for code implementation plans specifically
 - **orchestrating-tasks** — the skill that turns this workflow into executed action

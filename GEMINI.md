@@ -1,2 +1,2 @@
-@./skills/using-superpowers/SKILL.md
-@./skills/using-superpowers/references/gemini-tools.md
+@./skills/using-maxforge/SKILL.md
+@./skills/using-maxforge/references/gemini-tools.md

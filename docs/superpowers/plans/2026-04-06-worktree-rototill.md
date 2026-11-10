@@ -1,6 +1,6 @@
 # Worktree Rototill Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use maxforge-lab:subagent-driven-development (recommended) or maxforge-lab:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Make superpowers defer to native harness worktree systems when available, fall back to manual git worktrees when not, and fix three known finishing bugs.
 
@@ -650,7 +650,7 @@ WORKTREE_PATH=$(git rev-parse --show-toplevel)
 
 **If `GIT_DIR == GIT_COMMON`:** Normal repo, no worktree to clean up. Done.
 
-**If worktree path is under `.worktrees/` or `worktrees/`:** Superpowers created this worktree — we own cleanup.
+**If worktree path is under `.worktrees/` or `worktrees/`:** Maxforge Lab created this worktree — we own cleanup.
 
 ```bash
 MAIN_ROOT=$(git -C "$(git rev-parse --git-common-dir)/.." rev-parse --show-toplevel)
@@ -767,13 +767,13 @@ One-line changes to three files that reference `using-git-worktrees`.
 In `skills/executing-plans/SKILL.md`, change line 68 from:
 
 ```markdown
-- **superpowers:using-git-worktrees** - REQUIRED: Set up isolated workspace before starting
+- **maxforge-lab:using-git-worktrees** - REQUIRED: Set up isolated workspace before starting
 ```
 
 to:
 
 ```markdown
-- **superpowers:using-git-worktrees** - Ensures isolated workspace (creates one or verifies existing)
+- **maxforge-lab:using-git-worktrees** - Ensures isolated workspace (creates one or verifies existing)
 ```
 
 - [ ] **Step 2: Update subagent-driven-development integration line**
@@ -781,13 +781,13 @@ to:
 In `skills/subagent-driven-development/SKILL.md`, change line 268 from:
 
 ```markdown
-- **superpowers:using-git-worktrees** - REQUIRED: Set up isolated workspace before starting
+- **maxforge-lab:using-git-worktrees** - REQUIRED: Set up isolated workspace before starting
 ```
 
 to:
 
 ```markdown
-- **superpowers:using-git-worktrees** - Ensures isolated workspace (creates one or verifies existing)
+- **maxforge-lab:using-git-worktrees** - Ensures isolated workspace (creates one or verifies existing)
 ```
 
 - [ ] **Step 3: Update writing-plans context line**

@@ -171,11 +171,11 @@ Skill tool auto-invoked the right skill.
 
 **Finding:** bare skills auto-trigger *inconsistently* — the two that produce a distinct artifact
 fired; "research this" and "execute this" the model just did directly. This is exactly what the
-Superpowers docs warn about: skills need a session-start **bootstrap** that tells the agent to
+Maxforge Lab docs warn about: skills need a session-start **bootstrap** that tells the agent to
 invoke applicable skills before acting.
 
 **Fix (shipped):** added `skills/using-maxforge/SKILL.md` + a `hooks/` SessionStart hook that injects
-the bootstrap (mirroring Superpowers' mechanism). With it, all four fire. One honest nuance:
+the bootstrap (mirroring Maxforge Lab' mechanism). With it, all four fire. One honest nuance:
 `orchestrating-tasks` correctly *declines* to "execute" a plan that references infrastructure which
 doesn't exist (it investigates and refuses) — that is correct behavior, not a trigger failure; on a
 genuinely executable plan it fires and creates tracked tasks. This closes the previously-open

@@ -1,6 +1,6 @@
-# Superpowers for OpenCode
+# Maxforge Lab for OpenCode
 
-Complete guide for using Superpowers with [OpenCode.ai](https://opencode.ai).
+Complete guide for using Maxforge Lab with [OpenCode.ai](https://opencode.ai).
 
 ## Installation
 
@@ -18,7 +18,7 @@ registers all skills.
 Verify by asking: "Tell me about your superpowers"
 
 OpenCode uses its own plugin install. If you also use Claude Code, Codex, or
-another harness, install Superpowers separately for each one.
+another harness, install Maxforge Lab separately for each one.
 
 ### Migrating from the old symlink-based install
 
@@ -78,13 +78,13 @@ description: Use when [condition] - [what it does]
 
 Create project-specific skills in `.opencode/skills/` within your project.
 
-**Skill Priority:** Project skills > Personal skills > Superpowers skills
+**Skill Priority:** Project skills > Personal skills > Maxforge Lab skills
 
 ## Updating
 
-OpenCode installs Superpowers through a git-backed package spec. Some OpenCode
+OpenCode installs Maxforge Lab through a git-backed package spec. Some OpenCode
 and Bun versions pin that resolved git dependency in a lockfile or cache, so a
-restart may not pick up the newest Superpowers commit. If updates do not appear,
+restart may not pick up the newest Maxforge Lab commit. If updates do not appear,
 clear OpenCode's package cache or reinstall the plugin.
 
 To pin a specific version, use a branch or tag:

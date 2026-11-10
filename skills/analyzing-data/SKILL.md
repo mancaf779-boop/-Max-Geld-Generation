@@ -114,4 +114,4 @@ If you catch yourself about to do any of these, stop and give the honest correla
 - **researching-topics** — when you need context/benchmarks the data can't provide
 - **dataviz** — for any chart, graph, or dashboard
 - **designing-workflows** — turn findings into an action plan
-- **superpowers:verification-before-completion** — confirm the answer actually addresses the question
+- **maxforge-lab:verification-before-completion** — confirm the answer actually addresses the question

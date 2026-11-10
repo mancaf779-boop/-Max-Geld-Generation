@@ -103,10 +103,10 @@ run with real subagents under pressure. Full record in
 
 These skills cross-reference several skills from the
 [Superpowers](https://github.com/obra/superpowers) library
-(e.g. `superpowers:dispatching-parallel-agents`,
-`superpowers:subagent-driven-development`,
-`superpowers:systematic-debugging`,
-`superpowers:verification-before-completion`) for the heavy lifting they name
+(e.g. `maxforge-lab:dispatching-parallel-agents`,
+`maxforge-lab:subagent-driven-development`,
+`maxforge-lab:systematic-debugging`,
+`maxforge-lab:verification-before-completion`) for the heavy lifting they name
 as optional sub-skills. If Superpowers is also installed, those references
 light up; if not, the skills still stand on their own — the cross-references
 degrade to plain guidance.

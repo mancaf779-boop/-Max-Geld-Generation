@@ -3,7 +3,7 @@
 **Outcome:** Any open-ended goal ("figure out X and do something about it") is carried
 end-to-end — from not knowing, to knowing, to a written plan, to verified action —
 using four composable skills. **Verified by:** the goal's success criterion is met and
-confirmed by superpowers:verification-before-completion.
+confirmed by maxforge-lab:verification-before-completion.
 
 This is a step-by-step workflow built with the `designing-workflows` skill. It chains
 the four skills added alongside it. Each phase names the skill that owns it and the
@@ -23,14 +23,14 @@ observable result that lets the next phase begin.
 1. **Frame the goal**
    - Needs: the user's request.
    - Does: state the goal in one sentence and what "done" looks like. If fuzzy, use
-     superpowers:brainstorming to pin it down.
+     maxforge-lab:brainstorming to pin it down.
    - Done when: a one-line goal + success criterion is written down.
    - On failure (goal still unclear): stop and ask the human partner.
 
 2. **Research the unknowns** — skill: `researching-topics`
    - Needs: framed goal (step 1).
    - Does: frame the sub-questions, gather from independent sources (parallel via
-     superpowers:dispatching-parallel-agents), evaluate, synthesize, cite.
+     maxforge-lab:dispatching-parallel-agents), evaluate, synthesize, cite.
    - Done when: each sub-question is answered with citations, and gaps are listed.
    - On failure (can't find answers): report the gaps as findings; flag assumptions.
    - [parallel-safe] independent sub-questions fan out.
@@ -54,15 +54,15 @@ observable result that lets the next phase begin.
 5. **Execute every task and take action** — skill: `orchestrating-tasks`
    - Needs: the approved plan (step 4).
    - Does: turn each plan step into a tracked task; execute one at a time (or dispatch
-     to subagents via superpowers:subagent-driven-development); verify each against its
-     done-criterion; handle failures via superpowers:systematic-debugging.
+     to subagents via maxforge-lab:subagent-driven-development); verify each against its
+     done-criterion; handle failures via maxforge-lab:systematic-debugging.
    - Done when: every task is completed and verified.
    - On failure: follow each task's on-failure path; 3+ failures ⇒ return to step 4.
 
 6. **Verify and report**
    - Needs: all tasks closed (step 5).
    - Does: confirm the step-1 success criterion with
-     superpowers:verification-before-completion; report done / verified / skipped /
+     maxforge-lab:verification-before-completion; report done / verified / skipped /
      open, honestly.
    - Done when: the goal's success criterion is confirmed true.
 
@@ -79,12 +79,12 @@ observable result that lets the next phase begin.
 
 ## Risks / open questions
 
-- Skills authored to Superpowers **format** conventions and put through a first
+- Skills authored to Maxforge Lab **format** conventions and put through a first
   RED→GREEN→REFACTOR subagent eval pass (see `docs/eval-report.md`).
   Research/workflow/orchestration validated; `analyzing-data` had a real
   causation-under-pressure failure that was refactored and re-verified. This is a first
   hardening pass, not the full multi-iteration campaign the `writing-skills` Iron Law
-  describes for upstream deployment — run more scenarios with `superpowers:writing-skills`
+  describes for upstream deployment — run more scenarios with `maxforge-lab:writing-skills`
   before relying on them under heavy pressure or contributing them upstream.
 - Overlap with existing `writing-plans` / `executing-plans`: the new skills cross-
   reference rather than replace them and point to the more specific skill for code

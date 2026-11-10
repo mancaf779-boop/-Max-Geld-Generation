@@ -1,6 +1,6 @@
 # Visual Companion Auth Hardening Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use maxforge-lab:subagent-driven-development (recommended) or maxforge-lab:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Harden the brainstorming visual companion auth and reconnect flow while preserving trusted same-origin screen JavaScript and future vendored UI libraries.
 
@@ -35,7 +35,7 @@
 - Modify: `skills/brainstorming/scripts/stop-server.sh`
   - Fix shell lint.
 - Modify: `.gitignore`
-  - Add `.superpowers/`.
+  - Add `.maxforge-lab/`.
 - Optional docs update: `skills/brainstorming/visual-companion.md`
   - Mention bootstrap URL stripping and trusted same-origin screen JS if the code behavior changes need operator-facing explanation.
 
@@ -651,7 +651,7 @@ Run:
 
 ```bash
 cd /Users/drewritter/prime-rad/superpowers
-git check-ignore .superpowers/brainstorm/.last-token || true
+git check-ignore .maxforge-lab/brainstorm/.last-token || true
 ```
 
 Expected current output: no matching ignore rule.
@@ -661,7 +661,7 @@ Expected current output: no matching ignore rule.
 Add this line to `.gitignore`:
 
 ```gitignore
-.superpowers/
+.maxforge-lab/
 ```
 
 - [ ] **Step 3: Verify GREEN**
@@ -670,13 +670,13 @@ Run:
 
 ```bash
 cd /Users/drewritter/prime-rad/superpowers
-git check-ignore .superpowers/brainstorm/.last-token
+git check-ignore .maxforge-lab/brainstorm/.last-token
 ```
 
 Expected output:
 
 ```text
-.superpowers/brainstorm/.last-token
+.maxforge-lab/brainstorm/.last-token
 ```
 
 ## Task 9: Full Automated Verification

@@ -1,10 +1,10 @@
-# Superpowers for Kimi Code
+# Maxforge Lab for Kimi Code
 
-Complete guide for using Superpowers with [Kimi Code](https://github.com/MoonshotAI/kimi-code).
+Complete guide for using Maxforge Lab with [Kimi Code](https://github.com/MoonshotAI/kimi-code).
 
 ## Installation
 
-Superpowers is available in Kimi Code's plugin marketplace.
+Maxforge Lab is available in Kimi Code's plugin marketplace.
 
 Open the plugin manager:
 
@@ -12,7 +12,7 @@ Open the plugin manager:
 /plugins
 ```
 
-Go to `Marketplace` > `Superpowers` and install it.
+Go to `Marketplace` > `Maxforge Lab` and install it.
 
 You can also install from this repository:
 
@@ -38,7 +38,7 @@ The manifest does three things:
 2. Loads `using-superpowers` at session start through `sessionStart.skill`.
 3. Provides Kimi-specific tool mapping through `skillInstructions`.
 
-Kimi Code reads Superpowers skills from this repository. There are no copied skills, symlinks, hooks, or extra runtime dependencies.
+Kimi Code reads Maxforge Lab skills from this repository. There are no copied skills, symlinks, hooks, or extra runtime dependencies.
 
 ## Tool Mapping
 
@@ -63,7 +63,7 @@ Use Kimi Code's plugin manager:
 /plugins
 ```
 
-Select Superpowers and update it from there. Start a fresh session with `/new` after updating.
+Select Maxforge Lab and update it from there. Start a fresh session with `/new` after updating.
 
 ## Troubleshooting
 
@@ -75,7 +75,7 @@ Select Superpowers and update it from there. Start a fresh session with `/new` a
 
 ### Direct GitHub install used an old release
 
-Kimi Code installs the latest GitHub release for a bare repository URL when one exists. To test unreleased changes before the next Superpowers release, install the branch explicitly:
+Kimi Code installs the latest GitHub release for a bare repository URL when one exists. To test unreleased changes before the next Maxforge Lab release, install the branch explicitly:
 
 ```text
 /plugins install https://github.com/obra/superpowers/tree/dev

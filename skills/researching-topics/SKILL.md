@@ -39,7 +39,7 @@ Write the ONE question you must answer, plus the sub-questions that would settle
 ### 2. Gather in parallel
 Cast wide, from independent sources. When the search has independent branches, fan them out.
 
-**REQUIRED SUB-SKILL when subagents are available:** Use superpowers:dispatching-parallel-agents to run independent searches concurrently and return synthesis, not raw dumps.
+**REQUIRED SUB-SKILL when subagents are available:** Use maxforge-lab:dispatching-parallel-agents to run independent searches concurrently and return synthesis, not raw dumps.
 
 ### 3. Evaluate every source
 For each claim ask: Who says it? When? What's their incentive? Is it corroborated? Primary source beats a summary of a summary. Flag anything you can't corroborate as *unverified*.
@@ -88,7 +88,7 @@ Every non-obvious claim gets a source. State explicitly what you could NOT find 
 
 ## Integration
 
-- **superpowers:dispatching-parallel-agents** — fan out independent searches
+- **maxforge-lab:dispatching-parallel-agents** — fan out independent searches
 - **analyzing-data** — when the answer requires crunching numbers, not just reading
 - **designing-workflows** — feed findings into a plan
-- **superpowers:verification-before-completion** — confirm the question is actually answered before you stop
+- **maxforge-lab:verification-before-completion** — confirm the question is actually answered before you stop
